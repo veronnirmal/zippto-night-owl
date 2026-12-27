@@ -1,0 +1,11 @@
+Validation,Result
+Order count preserved,PASS
+Unique order IDs,PASS
+All rider costs mapped,PASS
+All packaging costs applied,PASS
+Store-night calendar complete,PASS
+Store costs reconciled,PASS
+No daytime store costs,PASS
+City contribution reconciled,PASS
+Store contribution reconciled,PASS
+No missing contribution margins,PASS
