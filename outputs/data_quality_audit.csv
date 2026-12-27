@@ -1,0 +1,9 @@
+Issue,Affected Rows,Before Rows,After Rows,Corrective Action,Validation
+Inconsistent City Names,102359,340249,340249,Standardised cities using stores master,13 labels reduced to 4 cities
+Mixed UTC and IST Timestamps,102224,340249,340249,Converted UTC timestamps to IST,All timestamps standardised
+Duplicate Order IDs,3702,340249,336547,Removed verified duplicate order IDs,Unique order IDs retained
+Test Orders,900,336547,335647,Excluded test transactions,No test orders retained
+Cancelled Orders,8661,335647,326986,Excluded cancelled transactions,Cancelled orders excluded
+Negative Refund Transactions,10005,326986,316981,Mapped refunds to original orders,Zero unmatched refunds
+Missing Promo Codes,259991,316981,316981,Replaced missing codes with NO_PROMO,Zero missing promo codes in delivered orders
+Missing Delivery Duration,18921,340249,340249,Verified missing values by status,No missing duration in delivered orders

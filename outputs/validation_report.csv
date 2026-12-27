@@ -1,0 +1,14 @@
+Validation Check,Result
+Unique Order IDs,PASS
+No Test Orders,PASS
+Delivered Orders Only,PASS
+Valid City Count,PASS
+No Missing Timestamps,PASS
+No Missing City Names,PASS
+No Missing Promo Codes,PASS
+No Missing Delivery Duration,PASS
+No Negative Net GMV,PASS
+Valid Refund Mapping,PASS
+No Missing Experiment Groups,PASS
+No Pre-launch Night Orders,PASS
+Financial Reconciliation,PASS
